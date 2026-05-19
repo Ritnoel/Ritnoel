@@ -7,6 +7,7 @@ I'm currently studying Software Development at Saxion University of Applied Scie
 
 🔧 What I Work With
 - Languages & Tools: Python, C#, SQL
+- Cloud: AWS
 - Web & Backend: Flask, Vue.js, PostgreSQL, SQLAlchemy
 - Data & Analytics: PowerBI, Tableau, dbt (Data Build Tool)
 - DevOps & Tooling: Docker, Git, GitLab CI/CD
