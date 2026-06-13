@@ -1,6 +1,7 @@
 # Hello there; welcome 👋🏾
 
 I'm a software developer with a background in Quantity Surveying — years of cost estimation, project analysis, and data-driven decision-making in construction. That foundation shapes how I build software: practical, purposeful, and grounded in real problems. My focus is on applying software to solve real challenges in the built environment.
+
 I'm currently studying Software Development at Saxion University of Applied Sciences (Netherlands).
 
 📝 I also share my learning journey and technical insights on my [Blog](https://medium.com/@bewarangritmwa).
