@@ -1,7 +1,6 @@
 # Hi, I'm Ritmwa 👋🏾
 
-I'm a data engineer with a Quantity Surveying background. I batch ELT pipelines and tested, documented dbt models, and I want to apply data engineering to the construction and built-environment industry. I'm completing a degree in Software Development at Saxion University of Applied Sciences in the Netherlands.
-
+I'm a data engineer with a Quantity Surveying background. I batch ELT pipelines and tested, documented dbt models, and I want to apply data engineering to the construction and built-environment industry.
 📝 I write about what I'm learning on my [blog](https://medium.com/@bewarangritmwa).
 
 ## 🔧 What I work with
@@ -9,7 +8,6 @@ I'm a data engineer with a Quantity Surveying background. I batch ELT pipelines 
 - **Languages:** Python, SQL
 - **Data tools:** Databricks, dbt, Apache Airflow, PostgreSQL, BigQuery, Elementary
 - **Cloud and DevOps:** AWS, Terraform, Docker, Linux, Git, GitHub Actions, GitLab CI/CD
-- **Software development:** Flask, SQLAlchemy, Vue.js, C#
 - **Reporting:** Tableau, Power BI
 - **Learning:** Apache Spark / PySpark
 
